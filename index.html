@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>José Gómez, Software Developer</title>
+<meta name="claude:search" content="Portfolio of José Gómez, a software developer from Nueva Esparta, Venezuela. It shows four projects with real screenshots: the SweetCounter and Mis Finanzas Flutter apps, the Helix maintenance ticketing system and the bt.viajes company website. Light page with dark phone and browser frames, readable in English or Spanish, with skills and contact details. A developer portfolio or personal site.">
+<meta name="description" content="Portfolio of José Gómez, software developer. Mobile and web apps built with Flutter, React and TypeScript.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Plan: light technical page; screenshots sit in dark device frames; each project carries the colour of its own app. One column of project blocks, personal first, work last and smaller. */
+:root{--bg:#F2F4F1;--surface:#FFFFFF;--ink:#121A17;--muted:#55625D;--line:#D3D9D5;--accent:#2440C8;--on-accent:#FFFFFF;--frame:#0F1513;
+--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1412;--surface:#161E1B;--ink:#E9EEEB;--muted:#9BA9A3;--line:#28332F;--accent:#93A5FF;--on-accent:#0B1020;--frame:#05080A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1412;--surface:#161E1B;--ink:#E9EEEB;--muted:#9BA9A3;--line:#28332F;--accent:#93A5FF;--on-accent:#0B1020;--frame:#05080A;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,.strip:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+html[data-lang="en"] .es,html[data-lang="es"] .en{display:none}
+.mono{font:500 12.5px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;flex-wrap:wrap}
+.brand{font:700 20px/1 var(--display);color:var(--ink);text-decoration:none}
+.nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nav a{color:var(--ink);text-decoration:none;font-size:15px}
+.nav a:hover{text-decoration:underline}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface)}
+.lang button{font:500 12.5px/1 var(--mono);padding:8px 12px;border:0;background:none;color:var(--muted);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+</style>
+<header class="wrap top">
+  <a class="brand" href="#top">José Gómez</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#projects"><span class="en">Projects</span><span class="es" lang="es">Proyectos</span></a>
+    <a href="#skills"><span class="en">Skills</span><span class="es" lang="es">Habilidades</span></a>
+    <a href="#contact"><span class="en">Contact</span><span class="es" lang="es">Contacto</span></a>
+    <span class="lang" role="group" aria-label="Language">
+      <button type="button" id="lang-en" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" id="lang-es" data-set-lang="es" aria-pressed="false">ES</button>
+    </span>
+  </nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;padding:40px 24px 72px}
+.hero h1{font-size:clamp(34px,5vw,58px);font-weight:700;margin:14px 0 20px}
+.hero .lead{font-size:19px;color:var(--muted);max-width:34em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;border:1px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn:hover{filter:brightness(1.08)}
+.stage{position:relative;padding:0 0 36px 56px}
+.window{background:var(--frame);border-radius:12px;padding:26px 6px 6px;box-shadow:0 24px 60px -30px rgba(10,20,16,.55);position:relative}
+.window::before{content:"";position:absolute;left:12px;top:10px;width:8px;height:8px;border-radius:50%;background:#5b6661;box-shadow:14px 0 0 #5b6661,28px 0 0 #5b6661}
+.window img{border-radius:6px;width:100%}
+.stage .phone{position:absolute;left:0;bottom:0;width:31%;min-width:120px}
+.phone{background:var(--frame);border-radius:22px;padding:7px;box-shadow:0 20px 44px -24px rgba(10,20,16,.6);margin:0}
+.phone img{border-radius:16px;width:100%}
+@media (max-width:860px){.hero{grid-template-columns:1fr;gap:36px;padding-top:16px}.stage{padding-left:40px}}
+</style>
+<main id="top">
+<section class="wrap hero">
+  <div>
+    <p class="mono"><span class="en">Software developer · Nueva Esparta, Venezuela</span><span class="es" lang="es">Desarrollador de software · Nueva Esparta, Venezuela</span></p>
+    <h1><span class="en">Mobile and web apps, built to be used every day.</span><span class="es" lang="es">Aplicaciones móviles y web, hechas para usarse todos los días.</span></h1>
+    <p class="lead"><span class="en">I'm José Gómez. I build mobile and web apps with Flutter, React and TypeScript, and since March 2026 I ship production software at Grupo BT Travel.</span><span class="es" lang="es">Soy José Gómez. Desarrollo aplicaciones móviles y web con Flutter, React y TypeScript, y desde marzo de 2026 publico software en producción en Grupo BT Travel.</span></p>
+    <div class="cta">
+      <a class="btn primary" href="#projects"><span class="en">See the projects</span><span class="es" lang="es">Ver los proyectos</span></a>
+      <a class="btn" href="https://www.linkedin.com/in/jos%C3%A9-g%C3%B3mez-bb600416a" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <div class="window"><img src="assets/finanzas-escritorio.webp" alt="" width="1280" height="800"></div>
+    <div class="phone"><img src="assets/sweet-inicio.webp" alt="" width="571" height="1152"></div>
+  </div>
+</section>
+
+<style>
+.band{border-top:1px solid var(--line);padding:64px 0}
+.band>.wrap>h2{font-size:clamp(26px,3.4vw,36px);font-weight:700}
+.band .sub{color:var(--muted);margin-top:8px;max-width:40em}
+.project{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;margin-top:48px;align-items:start}
+.project+.project{padding-top:48px;border-top:1px solid var(--line)}
+.ptitle{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ptitle h3{font-size:30px;font-weight:700}
+.swatch{width:14px;height:14px;border-radius:4px;background:var(--pc);flex:none}
+.pill{font:500 12px/1 var(--mono);letter-spacing:.03em;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);white-space:nowrap}
+.pill::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--pc);margin-right:7px}
+.project p.desc{margin-top:16px}
+.project ul{margin:18px 0 0;padding:0 0 0 20px;display:grid;gap:8px;color:var(--ink)}
+.project li::marker{color:var(--pc)}
+.project ul.stack{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 0;padding:0;list-style:none}
+.stack li{font:400 12.5px/1 var(--mono);padding:6px 9px;border-radius:6px;background:var(--surface);border:1px solid var(--line);color:var(--muted)}
+.note{font-size:14px;color:var(--muted);margin-top:16px}
+.shots{min-width:0}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 18px;scrollbar-width:thin}
+.strip figure{flex:0 0 218px;scroll-snap-align:start;margin:0}
+.strip figcaption,.wide figcaption{font:400 12.5px/1.4 var(--mono);color:var(--muted);margin-top:10px;text-align:center}
+.stripnav{display:flex;gap:8px;justify-content:flex-end;margin-top:4px}
+.stripnav button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:17px;cursor:pointer}
+.stripnav button:hover{border-color:var(--ink)}
+.wide{margin:0 0 22px}
+@media (max-width:860px){.project{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2><span class="en">Personal projects</span><span class="es" lang="es">Proyectos personales</span></h2>
+    <p class="sub"><span class="en">Apps I designed and built on my own time, for real people around me.</span><span class="es" lang="es">Aplicaciones que diseñé y desarrollé por mi cuenta, para personas reales de mi entorno.</span></p>
+
+    <article class="project" style="--pc:#FF7BAC">
+      <div>
+        <div class="ptitle"><span class="swatch"></span><h3>SweetCounter</h3><span class="pill"><span class="en">In daily use</span><span class="es" lang="es">En uso diario</span></span></div>
+        <p class="desc"><span class="en">A phone app for a small business that sells sweets at the office. The seller logs orders, keeps stock up to date and sends each customer a WhatsApp reminder of what they still have to pay.</span><span class="es" lang="es">Una app de teléfono para un pequeño negocio que vende dulces en la oficina. El vendedor registra los pedidos, mantiene el inventario al día y le envía a cada cliente un recordatorio por WhatsApp de lo que tiene pendiente.</span></p>
+        <ul>
+          <li><span class="en">Orders, stock and payments in one place, with low-stock alerts and a restock history.</span><span class="es" lang="es">Pedidos, inventario y pagos en un solo lugar, con alertas de bajo stock e historial de reposiciones.</span></li>
+          <li><span class="en">Works with no connection: the data lives on the phone, with backup and restore.</span><span class="es" lang="es">Funciona sin conexión: los datos viven en el teléfono, con respaldo y restauración.</span></li>
+          <li><span class="en">Payment reminders go out over WhatsApp in one tap, from editable message templates.</span><span class="es" lang="es">Los recordatorios de cobro salen por WhatsApp en un toque, con plantillas de mensaje editables.</span></li>
+        </ul>
+        <ul class="stack" aria-label="Stack"><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Drift · SQLite</li><li>go_router</li><li>Android</li><li>Windows</li></ul>
+        <p class="note"><span class="en">Customer names in the screenshots are fictitious.</span><span class="es" lang="es">Los nombres de clientes en las capturas son ficticios.</span></p>
+      </div>
+      <div class="shots">
+        <div class="strip" id="strip-sweet" tabindex="0" role="group" aria-label="SweetCounter screenshots">
+          <figure><div class="phone"><img src="assets/sweet-inicio.webp" width="571" height="1152" loading="lazy" alt="SweetCounter home screen with the day's exchange rates, total receivable and customers who owe"></div><figcaption><span class="en">Home</span><span class="es" lang="es">Inicio</span></figcaption></figure>
+          <figure><div class="phone"><img src="assets/sweet-pedidos.webp" width="571" height="1152" loading="lazy" alt="Orders list with pending and unpaid orders"></div><figcaption><span class="en">Orders</span><span class="es" lang="es">Pedidos</span></figcaption></figure>
+          <figure><div class="phone"><img src="assets/sweet-cliente.webp" width="720" height="1452" loading="lazy" alt="Customer detail with outstanding debt and buttons to charge in bolívares or record a payment"></div><figcaption><span class="en">Customer debt</span><span class="es" lang="es">Deuda del cliente</span></figcaption></figure>
+          <figure><div class="phone"><img src="assets/sweet-inventario.webp" width="571" height="1152" loading="lazy" alt="Inventory screen with stock steppers and restock buttons"></div><figcaption><span class="en">Inventory</span><span class="es" lang="es">Inventario</span></figcaption></figure>
+          <figure><div class="phone"><img src="assets/sweet-reposiciones.webp" width="571" height="1152" loading="lazy" alt="Restock history by date"></div><figcaption><span class="en">Restock history</span><span class="es" lang="es">Reposiciones</span></figcaption></figure>
+          <figure><div class="phone"><img src="assets/sweet-disponibilidad.webp" width="720" height="1452" loading="lazy" alt="Availability list of sweets in stock"></div><figcaption><span class="en">Availability</span><span class="es" lang="es">Disponibilidad</span></figcaption></figure>
+        </div>
+        <div class="stripnav"><button type="button" data-strip="strip-sweet" data-dir="-1" aria-label="Previous screenshots">&#8592;</button><button type="button" data-strip="strip-sweet" data-dir="1" aria-label="Next screenshots">&#8594;</button></div>
+      </div>
+    </article>
+
+    <article class="project" style="--pc:#14A38F">
+      <div>
+        <div class="ptitle"><span class="swatch"></span><h3>Mis Finanzas</h3><span class="pill"><span class="en">In development</span><span class="es" lang="es">En desarrollo</span></span></div>
+        <p class="desc"><span class="en">A personal finance app that keeps accounts, spending and plans on the device, with no sign-up and no server.</span><span class="es" lang="es">Una app de finanzas personales que guarda cuentas, gastos y planes en el dispositivo, sin registro y sin servidor.</span></p>
+        <ul>
+          <li><span class="en">Accounts, transactions, installments, savings goals, budgets and recurring bills, in several currencies.</span><span class="es" lang="es">Cuentas, movimientos, cuotas, metas de ahorro, presupuestos y pagos fijos, en varias monedas.</span></li>
+          <li><span class="en">Analytics by period, with charts of income, spending and savings rate.</span><span class="es" lang="es">Análisis por período, con gráficos de ingresos, gastos y tasa de ahorro.</span></li>
+          <li><span class="en">Encrypted backups that restore on another device, and layouts for phone and desktop.</span><span class="es" lang="es">Respaldos cifrados que se restauran en otro dispositivo, y diseño para teléfono y escritorio.</span></li>
+        </ul>
+        <ul class="stack" aria-label="Stack"><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Drift · SQLite</li><li>fl_chart</li><li>Android</li><li>Windows</li></ul>
+        <p class="note"><span class="en">These screenshots are rendered by the app's own test suite, with sample data.</span><span class="es" lang="es">Estas capturas las genera la propia batería de pruebas de la app, con datos de ejemplo.</span></p>
+      </div>
+      <div class="shots">
+        <figure class="wide"><div class="window"><img src="assets/finanzas-escritorio.webp" width="1280" height="800" loading="lazy" alt="Mis Finanzas desktop home with available balance, accounts, upcoming payments and recent movements"></div><figcaption><span class="en">Desktop home</span><span class="es" lang="es">Inicio en escritorio</span></figcaption></figure>
+        <div class="strip" id="strip-fin" tabindex="0" role="group" aria-label="Mis Finanzas screenshots">
+          <figure><div class="phone"><img src="assets/finanzas-inicio.webp" width="390" height="844" loading="lazy" alt="Phone home screen in dark theme"></div><figcaption><span class="en">Home</span><span class="es" lang="es">Inicio</span></figcaption></figure>
+          <figure><div class="phone"><img src="assets/finanzas-movimientos.webp" width="390" height="844" loading="lazy" alt="Transactions grouped by day"></div><figcaption><span class="en">Transactions</span><span class="es" lang="es">Movimientos</span></figcaption></figure>
+          <figure><div class="phone"><img src="assets/finanzas-creditos.webp" width="390" height="844" loading="lazy" alt="Credits and installments screen"></div><figcaption><span class="en">Credits</span><span class="es" lang="es">Créditos</span></figcaption></figure>
+          <figure><div class="phone"><img src="assets/finanzas-analisis.webp" width="390" height="844" loading="lazy" alt="Analytics screen with income, expenses and savings rate"></div><figcaption><span class="en">Analytics</span><span class="es" lang="es">Análisis</span></figcaption></figure>
+        </div>
+        <div class="stripnav"><button type="button" data-strip="strip-fin" data-dir="-1" aria-label="Previous screenshots">&#8592;</button><button type="button" data-strip="strip-fin" data-dir="1" aria-label="Next screenshots">&#8594;</button></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.work .project h3{font-size:25px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pair .window{padding:20px 5px 5px;border-radius:10px}
+.pair .window::before{top:7px;width:6px;height:6px;box-shadow:11px 0 0 #5b6661,22px 0 0 #5b6661}
+@media (max-width:520px){.pair{grid-template-columns:1fr}}
+</style>
+<section class="band work" id="work">
+  <div class="wrap">
+    <h2><span class="en">Work at Grupo BT Travel</span><span class="es" lang="es">Trabajo en Grupo BT Travel</span></h2>
+    <p class="sub"><span class="en">Built as part of my job in programming and development. Screenshots shown with the company's permission.</span><span class="es" lang="es">Desarrollados como parte de mi trabajo en programación y desarrollo. Capturas publicadas con permiso de la empresa.</span></p>
+
+    <article class="project" style="--pc:#F0505A">
+      <div>
+        <div class="ptitle"><span class="swatch"></span><h3>Helix</h3><span class="pill"><span class="en">In production</span><span class="es" lang="es">En producción</span></span></div>
+        <p class="desc"><span class="en">A maintenance ticketing system for hotels. Staff report a fault, the ticket moves across a status board, and managers see which rooms and equipment fail most.</span><span class="es" lang="es">Un sistema de tickets de mantenimiento para hoteles. El personal reporta una falla, el ticket avanza por un tablero de estados y la gerencia ve qué habitaciones y equipos fallan más.</span></p>
+        <ul>
+          <li><span class="en">Multi-tenant: one installation serves several hotels with separate data.</span><span class="es" lang="es">Multiempresa: una sola instalación atiende varios hoteles con datos separados.</span></li>
+          <li><span class="en">Scheduled jobs escalate tickets that pass their response time, and notifications reach the team live.</span><span class="es" lang="es">Tareas programadas escalan los tickets que superan su tiempo de respuesta, y las notificaciones llegan al equipo en vivo.</span></li>
+          <li><span class="en">Statistics by department, location and item, with reports and an audit log.</span><span class="es" lang="es">Estadísticas por departamento, ubicación y equipo, con reportes y registro de auditoría.</span></li>
+        </ul>
+        <ul class="stack" aria-label="Stack"><li>React</li><li>TypeScript</li><li>Express</li><li>Prisma</li><li>MySQL</li><li>Recharts</li><li>Tailwind CSS</li><li>Docker</li><li>GitHub Actions</li></ul>
+      </div>
+      <div class="shots">
+        <figure class="wide"><div class="window"><img src="assets/helix-estadisticas.webp" width="1600" height="744" loading="lazy" alt="Helix statistics dashboard with ticket totals, tickets per department and failures by location"></div><figcaption><span class="en">Statistics</span><span class="es" lang="es">Estadísticas</span></figcaption></figure>
+        <figure class="wide"><div class="window"><img src="assets/helix-tickets.webp" width="1600" height="732" loading="lazy" alt="Helix ticket board with status tabs"></div><figcaption><span class="en">Ticket board</span><span class="es" lang="es">Tablero de tickets</span></figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project" style="--pc:#1F4E9C">
+      <div>
+        <div class="ptitle"><span class="swatch"></span><h3>bt.viajes</h3><span class="pill"><span class="en">Live</span><span class="es" lang="es">En línea</span></span></div>
+        <p class="desc"><span class="en">A landing page for BT Viajes y Turismo, an airline consolidator: services, gallery and contact.</span><span class="es" lang="es">Una página de presentación para BT Viajes y Turismo, consolidador aéreo: servicios, galería y contacto.</span></p>
+        <ul class="stack" aria-label="Stack"><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Express</li><li>Prisma</li></ul>
+        <p class="note"><a href="https://bt.viajes" target="_blank" rel="noopener">bt.viajes</a></p>
+      </div>
+      <div class="shots">
+        <figure class="wide"><div class="window"><img src="assets/btviajes-1.webp" width="800" height="500" loading="lazy" alt="bt.viajes home page hero"></div></figure>
+        <div class="pair">
+          <div class="window"><img src="assets/btviajes-2.webp" width="800" height="500" loading="lazy" alt="bt.viajes services section"></div>
+          <div class="window"><img src="assets/btviajes-3.webp" width="800" height="500" loading="lazy" alt="bt.viajes gallery section"></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;margin-top:36px}
+.skills{display:grid;gap:18px;margin:0}
+.skills div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.skills dt{font:500 12.5px/1.6 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.skills dd{margin:0}
+.how h3{font-size:22px;font-weight:700;margin-bottom:12px}
+.how p+p{margin-top:14px}
+.how .facts{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:15.5px;color:var(--muted);display:grid;gap:6px}
+@media (max-width:860px){.cols{grid-template-columns:1fr;gap:40px}.skills div{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2><span class="en">Skills</span><span class="es" lang="es">Habilidades</span></h2>
+    <div class="cols">
+      <dl class="skills">
+        <div><dt><span class="en">Languages</span><span class="es" lang="es">Lenguajes</span></dt><dd>TypeScript, JavaScript, Dart, SQL, Python, HTML, CSS</dd></div>
+        <div><dt><span class="en">Mobile &amp; frontend</span><span class="es" lang="es">Móvil y frontend</span></dt><dd>Flutter, React, Next.js, Tailwind CSS</dd></div>
+        <div><dt><span class="en">Backend &amp; data</span><span class="es" lang="es">Backend y datos</span></dt><dd>Node.js, Express, Prisma, FastAPI, REST APIs, MySQL, PostgreSQL, SQLite</dd></div>
+        <div><dt><span class="en">AI &amp; automation</span><span class="es" lang="es">IA y automatización</span></dt><dd><span class="en">n8n, OpenAI and Gemini APIs, agent workflows with tool calling, prompt design, LLM evaluations</span><span class="es" lang="es">n8n, APIs de OpenAI y Gemini, flujos de agentes con uso de herramientas, diseño de prompts, evaluaciones de LLM</span></dd></div>
+        <div><dt><span class="en">DevOps &amp; testing</span><span class="es" lang="es">DevOps y pruebas</span></dt><dd>Docker, GitHub Actions, Nginx, Linux VPS, Git, Jest, Vitest, Playwright</dd></div>
+      </dl>
+      <div class="how">
+        <h3><span class="en">How I work</span><span class="es" lang="es">Cómo trabajo</span></h3>
+        <p><span class="en">I develop with AI coding agents every day. I write the spec first, keep the agent inside it, and use automated tests to check what comes back.</span><span class="es" lang="es">Desarrollo a diario con agentes de programación con IA. Primero escribo la especificación, mantengo al agente dentro de ella y reviso el resultado con pruebas automatizadas.</span></p>
+        <p><span class="en">At BT Travel I also design the prompts and workflows behind the company's WhatsApp and Instagram booking agents.</span><span class="es" lang="es">En BT Travel también diseño los prompts y los flujos de los agentes de reservas de la empresa en WhatsApp e Instagram.</span></p>
+        <div class="facts">
+          <span><span class="en">Licenciatura en Informática (bachelor's degree in Computer Science), Universidad de Oriente, 2026</span><span class="es" lang="es">Licenciatura en Informática, Universidad de Oriente, 2026</span></span>
+          <span><span class="en">Spanish (native) · English (C1)</span><span class="es" lang="es">Español (nativo) · Inglés (C1)</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.contact a{display:block;padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);text-decoration:none;color:var(--ink);overflow-wrap:anywhere}
+.contact a:hover{border-color:var(--accent)}
+.contact b{display:block;font:600 17px/1.3 var(--body);margin-top:8px}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:14px}
+@media (max-width:860px){.contact{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contact">
+  <div class="wrap">
+    <h2><span class="en">Contact</span><span class="es" lang="es">Contacto</span></h2>
+    <p class="sub"><span class="en">Open to software developer roles, remote or on site.</span><span class="es" lang="es">Disponible para puestos de desarrollo de software, remotos o presenciales.</span></p>
+    <div class="contact">
+      <a href="mailto:josefgomezg17@gmail.com"><span class="mono"><span class="en">Email</span><span class="es" lang="es">Correo</span></span><b>josefgomezg17@gmail.com</b></a>
+      <a href="https://www.linkedin.com/in/jos%C3%A9-g%C3%B3mez-bb600416a" target="_blank" rel="noopener"><span class="mono">LinkedIn</span><b>in/josé-gómez</b></a>
+      <a href="https://github.com/J17F" target="_blank" rel="noopener"><span class="mono">GitHub</span><b>github.com/J17F</b></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 José Gómez</div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement, KEY='jg-portfolio-lang';
+  function setLang(l,save){
+    root.setAttribute('data-lang',l); root.setAttribute('lang',l);
+    document.querySelectorAll('[data-set-lang]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-set-lang')===l));});
+    if(save){try{localStorage.setItem(KEY,l);}catch(e){}}
+  }
+  var saved=null; try{saved=localStorage.getItem(KEY);}catch(e){}
+  var first=saved||((navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en');
+  setLang(first,false);
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-set-lang'),true);});});
+  function move(strip,dir){var f=strip.querySelector('figure');var step=f?f.getBoundingClientRect().width+18:240;strip.scrollBy({left:dir*step*2,behavior:'smooth'});}
+  document.querySelectorAll('[data-strip]').forEach(function(b){b.addEventListener('click',function(){move(document.getElementById(b.getAttribute('data-strip')),Number(b.getAttribute('data-dir')));});});
+  document.querySelectorAll('.strip').forEach(function(s){s.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();move(s,1);}if(e.key==='ArrowLeft'){e.preventDefault();move(s,-1);}});});
+})();
+</script>
+</body>
+</html>
